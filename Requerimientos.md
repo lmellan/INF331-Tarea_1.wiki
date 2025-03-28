@@ -18,7 +18,7 @@ El sistema debe permitir la creación, consulta, actualización y eliminación d
 - No se deben permitir nombres de productos duplicados.
 - La cantidad debe ser un número entero no negativo.
 - El precio debe ser un número decimal positivo.
-- Las categorías deben estar predefinidas y almacenadas en el sistema.
+- Las categorías deben estar predefinidas y almacenadas en el sistema *(consultar)
 
 ---
 
@@ -33,10 +33,8 @@ El sistema debe permitir modificar la cantidad de productos cuando se vendan o s
   3. No permitir que la cantidad de un producto sea negativa.
 
 ### **Restricciones y validaciones**
-- No se pueden registrar ventas de productos con cantidad en `0`.
-- Se debe mostrar un mensaje de advertencia si un producto queda con stock bajo (por ejemplo, menor a `5` unidades).
+- ...
 
----
 
 ## 3. **Filtrado y Búsqueda**
 ### **Descripción**
@@ -64,7 +62,7 @@ El sistema debe generar reportes con información clave del inventario.
   3. **Listado de productos agotados:** Productos con stock igual a `0`.
 
 ### **Restricciones y validaciones**
-- Los reportes deben actualizarse en tiempo real al consultar la información.
+- Los reportes deben actualizarse en tiempo real al consultar la información dada cualquier actualización de los prodictos.
 
 ---
 
@@ -76,7 +74,6 @@ El sistema debe proteger el acceso mediante un mecanismo de autenticación por n
 - Un usuario debe:
   1. Iniciar sesión con nombre de usuario y contraseña.
   2. Recibir un mensaje de error si las credenciales son incorrectas.
-  3. Ser bloqueado tras `3` intentos fallidos consecutivos durante `10` minutos.
 
 ### **Restricciones y validaciones**
 - Solo los usuarios autenticados pueden acceder a las funciones del sistema.
