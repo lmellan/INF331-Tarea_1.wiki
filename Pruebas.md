@@ -1,18 +1,71 @@
-Definir estrategia de pruebas: ¿Cómo vamos a probar? ¿Quién prueba qué? ¿haremos pruebas cruzadas?
+# Testing
 
-* Definición de pruebas, según definición preparada en conjunto (puntos 1 y 2 de documento), cada prueba debe considerar, por ejemplo:
-> * Id_Test: Identificador de prueba
-> * Entrada al sistema: Entrada a la que se someterá el sistema o descripción de la prueba
-> * Resultado Esperado: Resultado que se espera, al ingresar al sistema a una determinada entrada
-> * Resultado Obtenido: Resultado obtenido al ingresar al sistema una determinada prueba
-> * Fallo o éxito: Éxito en caso de que resultado esperado sea igual a resultado obtenido, fallo en otro caso
-> * Cometario adicional: Comentario adicional asociado a la prueba, en caso de ser necesario
+## Estrategia de Pruebas
 
-* Preparación y ejecución de Pruebas:
-> * Ciclo de pruebas 1 (Primera ejecución de conjunto de pruebas):
-> > Preparar conjunto de pruebas de manera individual
-> > Ejecutar de manera individual sobre programa(s)
-> * Ciclo de pruebas 2 (Segunda ejecución de conjunto de pruebas):
-> > Consolidar con compañero un único conjunto de pruebas y ejecutar en conjunto de pruebas consolidadas a programa(s)
-> * Ciclo de pruebas 3 (Solo en caso de ser necesario):
-> > Registrar pruebas en archivo adjunto.
+El objetivo del proceso de pruebas es garantizar el correcto funcionamiento de la aplicación sobre un inventario de productos, validando cada funcionalidad de manera aislada y en conjunto. Para asegurar la calidad del sistema, se implementará una estrategia de pruebas estructurada en tres ciclos. El proceso se basa en **pruebas unitarias** automatizadas, con el registro y gestión de pruebas en **GreentestIA**.
+
+### ¿Cómo vamos a probar?
+1. **Pruebas unitarias**: Validación individual de cada método del servicio de productos.
+2. **Pruebas funcionales**: Verificación de flujos completos de uso de la aplicación.
+3. **Pruebas cruzadas**: Revisión del código y ejecución de pruebas entre los miembros del equipo.
+
+### ¿Quién prueba qué?
+- **Cada desarrollador (integrante del equipo)** es responsable de escribir y ejecutar pruebas unitarias para las funciones que implementa.
+- **Las pruebas funcionales** se revisarán en equipo para validar la integración de componentes.
+- **El registro de pruebas** se realizará en **GreentestIA** para documentar los resultados y asegurar la trazabilidad.
+
+## Implementación de Pruebas
+
+Para las pruebas se utilizan las siguientes herramientas:
+
+- **JUnit 5**: Framework para pruebas unitarias.
+- **Mockito**: Simulación de dependencias para pruebas sin acceder a la base de datos real.
+
+### ProductoServicesTest
+
+La clase `ProductoServicesTest` ha sido desarrollada para validar el correcto funcionamiento de los métodos principales del servicio de productos. 
+
+Cada método de prueba sigue la siguiente estructura:
+1. **Escenario de prueba**: Se establece el contexto inicial.
+2. **Definición del comportamiento esperado**: Se utiliza `when()` para definir la respuesta simulada.
+3. **Ejecución del método del servicio**: Se ejecuta la funcionalidad a probar.
+4. **Validación del resultado**: Se utilizan aserciones como `assertEquals()` y `assertTrue()` para verificar el comportamiento esperado.
+
+Se utiliza una convención para nombrar las pruebas, denominada **MDE**:
+- `Method_DO?_Expect` (Ejemplo: `createProduct_ValidInput_Success`)
+
+Para ejecutar las pruebas, se utiliza el siguiente comando en la raíz del proyecto:
+```sh
+mvn test
+```
+
+## Registro de Pruebas en GreentestIA
+Todas las pruebas se registrarán en **GreentestIA** para mantener un historial detallado y facilitar el análisis de resultados. Cada prueba incluirá los siguientes datos:
+
+- **Id_Test**: Identificador único de la prueba.
+- **Entrada al sistema**: Datos de entrada o escenario a evaluar.
+- **Resultado esperado**: Comportamiento esperado del sistema.
+- **Resultado obtenido**: Resultado real tras la ejecución.
+- **Fallo o éxito**: Comparación entre el resultado esperado y el obtenido.
+- **Comentario adicional**: Observaciones relevantes.
+
+## Ciclo de Pruebas
+
+### Ciclo 1: Primera ejecución de pruebas
+1. Preparación individual de los casos de prueba.
+2. Ejecución de pruebas en entornos locales.
+3. Registro de resultados en **GreentestIA**.
+
+### Ciclo 2: Consolidación y ejecución conjunta
+1. Integración de los casos de prueba en un conjunto unificado.
+2. Ejecución de pruebas en conjunto sobre el programa.
+
+### Ciclo 3 (Opcional): Pruebas adicionales
+Si se detectan errores o inconsistencias, se realizará un tercer ciclo con:
+1. Ajustes en las pruebas.
+2. Nueva ejecución y validación de resultados.
+3. Registro final en **GreentestIA**.
+
+
+
+
