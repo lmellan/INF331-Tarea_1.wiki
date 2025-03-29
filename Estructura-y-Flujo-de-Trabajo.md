@@ -4,7 +4,7 @@
 - **Lenguaje:** Java  
 - **Framework:** Spring Boot  
 - **IDE:** Visual Studio Code e IntelliJ IDEA  
-- **Control de versiones:** Git y GitHub  
+- **Control de versiones:** GitHub  
 - **Estructura del Backend:** Separación en **entidades**, **repositorios**, **controladores** y **servicios**  
 - **Estructura de carpetas:** Estándar para proyectos Spring Boot  
 
