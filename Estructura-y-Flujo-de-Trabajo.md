@@ -1,5 +1,5 @@
 
-## Organización del Proyecto  
+# Organización del Proyecto  
 
 - **Lenguaje:** Java  
 - **Framework:** Spring Boot  
@@ -8,7 +8,7 @@
 - **Estructura del Backend:** Separación en **entidades**, **repositorios**, **controladores** y **servicios**  
 - **Estructura de carpetas:** Estándar para proyectos Spring Boot  
 
-## Gestión del Código Fuente  
+# Gestión del Código Fuente  
 
 ### Estrategia de Administración  
 El proyecto utiliza **Git Flow**, un modelo de ramificación estructurado que facilita la colaboración y la estabilidad del código.  
@@ -25,7 +25,7 @@ El proyecto utiliza **Git Flow**, un modelo de ramificación estructurado que fa
 - **`feature/<nombre>`** → Ramas para el desarrollo de nuevas funcionalidades (ejemplo: `feature/CRUD-productos`).  
 - **`hotfix/<nombre>`** → Ramas dedicadas a la corrección de errores críticos en producción.  
 
-## Normas de Desarrollo  
+# Normas de Desarrollo  
 
 ### Protección de Ramas  
 Para garantizar la estabilidad del código, se aplican las siguientes reglas en GitHub:  
@@ -60,7 +60,7 @@ Para garantizar la estabilidad del código, se aplican las siguientes reglas en 
 3. El código se revisa, prueba y, tras ser aprobado, se integra en `develop`.  
 4. Cuando la versión está lista, `develop` se fusiona en `main` para su despliegue.  
 
-## Manejo de Logs  
+# Manejo de Logs  
 
 Para la correcta gestión de logs en el proyecto, se siguen las siguientes reglas:  
 - **Niveles de logs:** Se usan `INFO`, `WARN`, `ERROR`, entre otros.  
@@ -73,14 +73,14 @@ Para la correcta gestión de logs en el proyecto, se siguen las siguientes regla
 
 
 
-## Comunicación y Seguimiento  
+# Comunicación y Seguimiento  
 
 Para mejorar la coordinación del equipo, se utilizan las siguientes herramientas:  
 - **GitHub:** Gestión de versiones y control de cambios.  
 - **Slack:** Canal del equipo con integración a GitHub para visualizar commits, pull requests y merges.  
 
 
-## Evidencia del Flujo de Trabajo  
+# Evidencia del Flujo de Trabajo  
 
 El desarrollo del proyecto se documentará con las siguientes evidencias:  
 
