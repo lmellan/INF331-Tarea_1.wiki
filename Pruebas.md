@@ -1,6 +1,4 @@
-# Testing
-
-## Estrategia de Pruebas
+# Estrategia de Pruebas
 
 El objetivo del proceso de pruebas es garantizar el correcto funcionamiento de la aplicación sobre un inventario de productos, validando cada funcionalidad de manera aislada y en conjunto. Para asegurar la calidad del sistema, se implementará una estrategia de pruebas estructurada en tres ciclos. El proceso se basa en **pruebas unitarias** automatizadas, con el registro y gestión de pruebas en **GreentestIA**.
 
@@ -14,7 +12,7 @@ El objetivo del proceso de pruebas es garantizar el correcto funcionamiento de l
 - **Las pruebas funcionales** se revisarán en equipo para validar la integración de componentes.
 - **El registro de pruebas** se realizará en **GreentestIA** para documentar los resultados y asegurar la trazabilidad.
 
-## Implementación de Pruebas
+# Implementación de Pruebas
 
 Para las pruebas se utilizan las siguientes herramientas:
 
@@ -39,7 +37,7 @@ Para ejecutar las pruebas, se utiliza el siguiente comando en la raíz del proye
 mvn test
 ```
 
-## Registro de Pruebas en GreentestIA
+# Registro de Pruebas en GreentestIA
 Todas las pruebas se registrarán en **GreentestIA** para mantener un historial detallado y facilitar el análisis de resultados. Cada prueba incluirá los siguientes datos:
 
 - **Id_Test**: Identificador único de la prueba.
@@ -49,7 +47,7 @@ Todas las pruebas se registrarán en **GreentestIA** para mantener un historial 
 - **Fallo o éxito**: Comparación entre el resultado esperado y el obtenido.
 - **Comentario adicional**: Observaciones relevantes.
 
-## Ciclo de Pruebas
+# Ciclo de Pruebas
 
 ### Ciclo 1: Primera ejecución de pruebas
 1. Preparación individual de los casos de prueba.
