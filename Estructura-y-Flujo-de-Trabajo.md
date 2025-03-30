@@ -60,6 +60,18 @@ Para garantizar la estabilidad del código, se aplican las siguientes reglas en 
 3. El código se revisa, prueba y, tras ser aprobado, se integra en `develop`.  
 4. Cuando la versión está lista, `develop` se fusiona en `main` para su despliegue.  
 
+## Manejo de Logs  
+
+Para la correcta gestión de logs en el proyecto, se siguen las siguientes reglas:  
+- **Niveles de logs:** Se usan `INFO`, `WARN`, `ERROR`, entre otros.  
+- **Salida en consola:** Solo se muestran los logs de nivel `WARN` y `ERROR` para evitar ruido en el entorno de desarrollo.  
+- **Archivo de logs:** Todos los logs, incluidos los de nivel `INFO`, se almacenan en un archivo llamado `app.log` dentro de la carpeta de logs del proyecto.  
+- **Librería utilizada:** Se emplea **Log4j2** como sistema de logging.  
+- **Formato de logs:** Se sigue un formato estructurado con fecha, nivel y mensaje para facilitar el monitoreo y debugging.  
+
+
+
+
 
 ## Comunicación y Seguimiento  
 
