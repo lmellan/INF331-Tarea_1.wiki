@@ -111,6 +111,7 @@ Para responder esto:
 - Revisamos si las funcionalidades (CRUD, stock, autenticación, reportes) abordan correctamente las necesidades del usuario.
 - Validamos que la interfaz CLI sea intuitiva y accesible.
 - Comparamos los requerimientos con escenarios de uso reales.
+- Realizamos las preguntas necesarias a quien nuestrio cliente (profesor en este caso).
 
 
 # Verificación
