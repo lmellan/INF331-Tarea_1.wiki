@@ -1,13 +1,3 @@
-
-# Organización del Proyecto  
-
-- **Lenguaje:** Java  
-- **Framework:** Spring Boot  
-- **IDE:** Visual Studio Code e IntelliJ IDEA  
-- **Control de versiones:** GitHub  
-- **Estructura del Backend:** Separación en **entidades**, **repositorios**, **controladores** y **servicios**  
-- **Estructura de carpetas:** Estándar para proyectos Spring Boot  
-
 # Gestión del Código Fuente  
 
 ### Estrategia de Administración  
@@ -17,7 +7,7 @@ El proyecto utiliza **Git Flow**, un modelo de ramificación estructurado que fa
 1. **Claridad y organización:** Define ramas específicas para cada etapa del desarrollo.  
 2. **Colaboración eficiente:** Permite que cada desarrollador trabaje en su propia funcionalidad sin afectar la versión estable.  
 3. **Pruebas e integración progresiva:** La rama `develop` funciona como entorno de pruebas antes de pasar a producción.  
-4. **Adecuado para proyectos escalables:** Es un estándar en la industria para equipos de desarrollo.  
+4 **Adecuado para proyectos escalables:** Es un estándar en la industria para equipos de desarrollo.  
 
 ### Estructura de Ramas  
 - **`main`** → Versión estable y lista para producción.  
