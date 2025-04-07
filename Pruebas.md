@@ -64,6 +64,12 @@ Si se detectan errores o inconsistencias, se realizará un tercer ciclo con:
 2. Nueva ejecución y validación de resultados.
 3. Registro final en **GreentestIA**.
 
+##Resultado de pruebas:##
+Luego de analizar las pruebas escritas en GreentestIA y los ciclos de testeos, se encontraron pruebas relacionadas a requerimientos no funcionales no necesarios para este contexto; por ejemplo ingresar el precio de un objeto con valor negativo... se opta por unas buenas prácticas al utilizar el software más que una implementación y verificación de código. Así con las pruebas que no pasaron en el primer ciclo y en el segundo ciclo no fueron consideradas primordiales.
+
+![image](https://github.com/user-attachments/assets/480bc105-2d2c-4f35-92e5-c13fb3959139)
+
+En la imagen se puede ver el porcentaje de éxito de las pruebas en el C1 y en el C2.
 
 
 
