@@ -33,7 +33,13 @@ El sistema debe permitir modificar la cantidad de productos cuando se vendan o s
   3. No permitir que la cantidad de un producto sea negativa.
 
 ### **Restricciones y validaciones**
-- ...
+- Validación de cantidad: El nuevo valor de stock debe ser mayor o igual a cero.
+
+- Solo valores numéricos enteros positivos deben aceptarse como entrada de cantidad.
+
+- Solo usuarios autenticados pueden realizar operaciones de modificación de stock.
+
+- Validar existencia del producto antes de modificar su cantidad.
 
 
 ## 3. **Filtrado y Búsqueda**
@@ -48,8 +54,9 @@ El sistema debe permitir a los usuarios buscar productos por nombre y filtrar po
 
 ### **Restricciones y validaciones**
 - Si no hay coincidencias en la búsqueda, se debe mostrar un mensaje indicando que el producto no existe.
-
----
+- Normalización del texto para garantizar consistencia con los datos almacenados.
+- No se deben permitir búsquedas vacías (ej. input en blanco).
+- Solo usuarios que hayan iniciado sesión pueden acceder al menú de búsqueda.
 
 ## 4. **Generación de Reportes**
 ### **Descripción**
@@ -62,9 +69,8 @@ El sistema debe generar reportes con información clave del inventario.
   3. **Listado de productos agotados:** Productos con stock igual a `0`.
 
 ### **Restricciones y validaciones**
-- Los reportes deben actualizarse en tiempo real al consultar la información dada cualquier actualización de los prodictos.
-
----
+- Los reportes deben actualizarse en tiempo real al consultar la información dada cualquier actualización de los productos.
+-Los reportes deben imprimirse por consola en formato claro, con separación visual por producto.
 
 ## 5. **Autenticación**
 ### **Descripción**
@@ -78,8 +84,8 @@ El sistema debe proteger el acceso mediante un mecanismo de autenticación por n
 ### **Restricciones y validaciones**
 - Solo los usuarios autenticados pueden acceder a las funciones del sistema.
 - Los intentos de inicio de sesión deben registrarse en logs, tanto si son exitosos como si fallan.
-
----
+- No se debe permitir el acceso si el nombre de usuario no existe o si la contraseña no coincide, aunque el nombre de usuario sea válido.
+- No se permite el registro de usuarios duplicados (nombre de usuario ya existente).
 
 # Requerimientos No Funcionales
 
@@ -101,7 +107,7 @@ La validación verifica que los requisitos aborden correctamente el problema pla
 
 1. **Claridad en los requisitos**: Definir detalladamente cada funcionalidad del sistema.
 2. **Definir restricciones y criterios de aceptación**: Especificar valores permitidos y reglas de negocio.
-3. **Revisión con el equipo y cliente (profesor quiza)**: Consultar para validar que los requisitos cubren la necesidad real.
+3. **Revisión con el equipo y cliente (profesor quizá)**: Consultar para validar que los requisitos cubren la necesidad real.
 4. **Documentar supuestos asumidos**: Explicar cualquier decisión tomada (ejemplo: filtrado avanzado, creación de categorías).
 
 Nos preguntamos: **¿Estamos resolviendo el problema correcto?**
@@ -111,7 +117,7 @@ Para responder esto:
 - Revisamos si las funcionalidades (CRUD, stock, autenticación, reportes) abordan correctamente las necesidades del usuario.
 - Validamos que la interfaz CLI sea intuitiva y accesible.
 - Comparamos los requerimientos con escenarios de uso reales.
-- Realizamos las preguntas necesarias a quien nuestrio cliente (profesor en este caso).
+- Realizamos las preguntas necesarias a nuestro cliente (profesor en este caso).
 
 
 # Verificación
@@ -135,6 +141,4 @@ Para asegurar que el software cumple con los requerimientos:
 - Se contrastarán los resultados esperados con los obtenidos.
 - Se validará el almacenamiento correcto de datos (BD).
 - Se revisarán los logs generados.
-
-
 
