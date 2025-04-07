@@ -13,7 +13,7 @@ El proyecto utiliza **Git Flow**, un modelo de ramificación estructurado que fa
 - **`main`** → Versión estable y lista para producción.  
 - **`develop`** → Rama de integración donde se consolidan nuevas funcionalidades antes de ser liberadas.  
 - **`feature/<nombre>`** → Ramas para el desarrollo de nuevas funcionalidades (ejemplo: `feature/CRUD-productos`).  
-- **`hotfix/<nombre>`** → Ramas dedicadas a la corrección de errores críticos en producción.  
+- **`fix/<nombre>`** → Ramas dedicadas a la corrección de errores críticos en producción.  
 
 # Normas de Desarrollo  
 
