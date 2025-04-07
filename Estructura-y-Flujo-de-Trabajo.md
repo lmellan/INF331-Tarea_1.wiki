@@ -67,7 +67,7 @@ Para la correcta gestión de logs en el proyecto, se siguen las siguientes regla
 
 Para mejorar la coordinación del equipo, se utilizan las siguientes herramientas:  
 - **GitHub:** Gestión de versiones y control de cambios.  
-- **Slack:** Canal del equipo con integración a GitHub para visualizar commits, pull requests y merges.  
+- **Slack:** Canal del equipo con integración a GitHub para visualizar commits, pull requests y merges, y comunicarse. 
 
 
 # Evidencia del Flujo de Trabajo  
