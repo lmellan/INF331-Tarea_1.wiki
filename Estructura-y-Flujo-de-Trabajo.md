@@ -87,3 +87,8 @@ El desarrollo del proyecto se documentará con las siguientes evidencias:
 
 
    <img src="https://github.com/user-attachments/assets/d750ef6d-a6f4-43fe-ba08-21313b971475" width="700">  
+
+
+   <img src="https://github.com/user-attachments/assets/27ba39d4-dcf3-4bd1-934b-6f0c3886e360" width="700">  
+
+
