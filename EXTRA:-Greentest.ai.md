@@ -15,7 +15,10 @@ Durante el uso de la plataforma **Greentest.ai** para la generación de pruebas 
    Actualmente, una vez eliminada una prueba, no existe una forma de recuperarla. Sería recomendable contar con una papelera o sistema de respaldo para recuperar pruebas eliminadas accidentalmente.
 
 4. ### **Roles de miembros poco claros y limitados**
-No es del todo claro cuáles son los roles que se pueden asignar a los miembros del equipo. Además, las opciones disponibles parecen ser muy limitadas (solo 2 roles). Sería útil contar con mayor flexibilidad y descripción de permisos por rol para facilitar el trabajo colaborativo.
+   No es del todo claro cuáles son los roles que se pueden asignar a los miembros del equipo. Además, las opciones disponibles parecen ser muy limitadas (solo 2 roles). Sería útil contar con mayor flexibilidad y descripción de permisos por rol para facilitar el trabajo colaborativo.
+
+5. Falta de feedback visual inmediato
+   En algunas acciones como generar pruebas o ejecutar múltiples, no siempre queda claro si la acción se está realizando. Un loader, ícono de progreso o mensaje de confirmación podría mejorar la percepción de respuesta del sistema.
 
 
 ## Recomendaciones de mejora
@@ -25,6 +28,9 @@ No es del todo claro cuáles son los roles que se pueden asignar a los miembros 
 
 2. ### **Integración con Git**  
    Se recomienda integrar la plataforma con sistemas de control de versiones como Git. Esto permitiría vincular las pruebas generadas directamente con los repositorios de código, facilitando su seguimiento, versionamiento y automatización en flujos CI/CD.
+
+3. ### **Reordenar las pruebas**
+Sería útil permitir al usuario reordenar las pruebas manualmente o mediante criterios como nombre, fecha de creación o tipo, estado. Esto facilitaría su organización, especialmente cuando se trabaja con un gran número de pruebas.
 
 
 
