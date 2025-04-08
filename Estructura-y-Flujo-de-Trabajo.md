@@ -13,7 +13,7 @@ El proyecto utiliza **Git Flow**, un modelo de ramificación estructurado que fa
 - **`main`** → Versión estable y lista para producción.  
 - **`develop`** → Rama de integración donde se consolidan nuevas funcionalidades antes de ser liberadas.  
 - **`feature/<nombre>`** → Ramas para el desarrollo de nuevas funcionalidades (ejemplo: `feature/CRUD-productos`).  
-- **`fix/<nombre>`** → Ramas dedicadas a la corrección de errores críticos en producción.  
+- **`fix/<nombre>`** → Ramas dedicadas a la corrección de errores críticos.  
 
 # Normas de Desarrollo  
 
@@ -61,8 +61,6 @@ Para la correcta gestión de logs en el proyecto, se siguen las siguientes regla
 
 
 
-
-
 # Comunicación y Seguimiento  
 
 Para mejorar la coordinación del equipo, se utilizan las siguientes herramientas:  
@@ -78,7 +76,11 @@ El desarrollo del proyecto se documentará con las siguientes evidencias:
 2. **Historial de commits y ramas en GitHub** (evidencia de uso de Git Flow).  
 
 
-   <img src="https://github.com/user-attachments/assets/d4d23341-f2a6-4a2e-b18c-a58cefc1a171" width="700">  
+   <img src="https://github.com/user-attachments/assets/d4d23341-f2a6-4a2e-b18c-a58cefc1a171" width="700"> 
+
+
+   <img src="https://github.com/user-attachments/assets/d67bd96f-5536-4a70-b5e9-0080d1c20fec" width="700"> 
+ 
 
 3. **Integración de GitHub con Slack** (capturas de notificaciones y actividades).  
 
