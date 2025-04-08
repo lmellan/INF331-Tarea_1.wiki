@@ -29,5 +29,10 @@ Durante el uso de la plataforma **Greentest.ai** para la generación de pruebas 
 3. ### **Reordenar las pruebas**
    Sería útil permitir al usuario reordenar las pruebas manualmente o mediante criterios como nombre, fecha de creación o tipo, estado. Esto facilitaría su organización, especialmente cuando se trabaja con un gran número de pruebas.
 
+4. Asignación de pruebas a miembros del equipo
+   Sería útil que al crear una prueba se pudiera asignar directamente a un miembro del equipo, es decir, que aparezca un selector con los miembros y que se les notificará una vez asignados a dicha prueba. Esto permitiría una mejor organización del trabajo y claridad en la distribución de responsabilidades.
+
+
+
 
 
