@@ -17,8 +17,8 @@ Durante el uso de la plataforma **Greentest.ai** para la generación de pruebas 
 4. ### **Roles de miembros poco claros y limitados**
    No es del todo claro cuáles son los roles que se pueden asignar a los miembros del equipo. Además, las opciones disponibles parecen ser muy limitadas (solo 2 roles). Sería útil contar con mayor flexibilidad y descripción de permisos por rol para facilitar el trabajo colaborativo.
 
-5. ### **Tamaño del botón “Guardar prueba”**
-   El botón “Guardar prueba” tiene un tamaño muy reducido, lo que provoca que el texto quede ajustado al borde del botón. Sería recomendable aumentar su tamaño o aplicar un padding más generoso para mejorar la legibilidad y la estética.
+5. ### **Tamaño del botón “Guardar nueva versión”**
+   El botón “Guardar nueva versión” tiene un tamaño muy reducido, lo que provoca que el texto quede ajustado al borde del botón. Sería recomendable aumentar su tamaño o aplicar un padding más generoso para mejorar la legibilidad y la estética.
 
 ![image](https://github.com/user-attachments/assets/e84e6e02-d9a2-4a66-b428-30a035612fcf)
 
