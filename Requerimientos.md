@@ -20,8 +20,6 @@ El sistema debe permitir la creación, consulta, actualización y eliminación d
 - El precio debe ser un número decimal positivo.
 - Las categorías deben estar predefinidas y almacenadas en el sistema *(consultar)
 
----
-
 ## 2. **Gestión de Stock**
 ### **Descripción**
 El sistema debe permitir modificar la cantidad de productos cuando se vendan o se reciban nuevas unidades.
